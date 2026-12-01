@@ -35,7 +35,7 @@ print(reg.postmortem("INC-101"))
 - **Regulatory clocks.** Built in with their sources: GDPR Art. 33 (72 hours), EU AI Act Art. 73 serious incidents (15 days, 2 days for widespread infringement, 10 days for death), NIS2 Art. 23 (24 hours early warning, 72 hours notification, final report one month after the notification). Add your own contract or sector duties with `define_obligation`.
 - **Detection and response, measured.** Time to detect (when it began to when you knew), acknowledge, mitigate and resolve, each as mean, median and p90, plus attainment per target. The share of incidents found by users or third parties before your own monitoring is the number that tells you whether detection works.
 - **The failure that came back.** `repeats` finds incidents on the same system with the same failure mode inside a window, the ones the last fix did not hold. `calibration` checks the scoring itself: for each predicted severity, how long incidents really took and how often a person later moved the severity.
-- **Postmortems that audit themselves.** A timeline, a table of response against targets, regulatory duties and follow up actions with owners and due dates. `gaps()` lists what a reviewer would send it back for: no root cause, no impact, no acknowledgement time, no follow up to detect it sooner, and for AI output failures (hallucination, injection, leakage, bias) no regression case added to the eval suite. Pairs with [eval.forge](https://github.com/AndMaverick/eval.forge): the follow up records the case id.
+- **Postmortems that audit themselves.** A timeline, a table of response against targets, regulatory duties and follow up actions with owners and due dates. `gaps()` lists what a reviewer would send it back for: no root cause, no impact, no acknowledgement time, no follow up to detect it sooner, and for AI output failures (hallucination, injection, leakage, bias) no regression case added to the eval suite. Pairs with eval.forge (a proprietary AndMaverick product): the follow up records the case id.
 - **A register you can keep.** One JSON file, written atomically, every field and every event kept. A CLI runs the whole thing, and `status` exits 1 when a target is missed or a duty is overdue, so a scheduled job can page someone.
 
 ## Command line
@@ -87,7 +87,7 @@ python -m unittest discover -s tests -t . -v
 
 67 tests, with durations and attainment worked out by hand in the test cases. Ruff and mypy strict run in CI on Python 3.10 to 3.13.
 
-**Related repositories:** [agent.trace](https://github.com/AndMaverick/agent.trace) records the run that failed, with its cost and latency. [mao-framework](https://github.com/AndMaverick/mao-framework) has a smaller incident register inside `mao.assure` for governed runs.
+**Related repositories:** agent.trace (a proprietary AndMaverick product) records the run that failed, with its cost and latency. [mao-framework](https://github.com/AndMaverick/mao-framework) has a smaller incident register inside `mao.assure` for governed runs.
 
 MIT licensed. Built by [AndMaverick LLC](https://www.andmaverick.com).
 
