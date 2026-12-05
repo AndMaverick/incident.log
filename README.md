@@ -95,4 +95,23 @@ MIT licensed. Built by [AndMaverick LLC](https://www.andmaverick.com).
 
 **Read the thinking:** [Nobody Signs for the Agent](https://blog.andmaverick.com/nobody-signs-for-the-agent?utm_source=github&utm_medium=repo&utm_campaign=incident.log)
 
+<!-- connected-work:start -->
+## Connected work
+
+Part of **Trust** in the AndMaverick body of work. Evidence that an AI system did what it was allowed to do, and that nobody edited the record.
+
+**Read:**
+
+- [Nobody Signs for the Agent](https://blog.andmaverick.com/nobody-signs-for-the-agent)
+
+**Next to this:**
+
+- [agent.trace](https://github.com/AndMaverick/agent.trace). agent.trace records what a run did. incident.log decides how severe the failure was and who owns it.
+- [lex.machine](https://github.com/AndMaverick/lex.machine). incident.log tracks failures against an SLA. lex.machine ties controls to the evidence for them.
+
+**The problem area behind it:** production ai at scale. Built independently, with no employer or client material.
+
+[The whole map](https://github.com/AndMaverick/AndMaverick#how-it-connects)
+<!-- connected-work:end -->
+
 **If this is your problem.** If a system you run can fail in ways that matter, the controls belong in the architecture, not in the postmortem. I am happy to talk through yours. [Begin a conversation](https://calendly.com/andmaverick?utm_source=github&utm_medium=repo&utm_campaign=incident.log).
